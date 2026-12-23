@@ -4,7 +4,7 @@ from dash import Dash, html
 app = Dash(__name__)
 
 app.layout = html.Div([
-    html.H1("Helloee World!"),
+    html.H1("Helloe World!"),
     html.P("My first Dash application")
 ])
 
